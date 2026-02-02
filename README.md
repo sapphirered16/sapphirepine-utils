@@ -19,8 +19,11 @@ A comprehensive system resource monitoring script that tracks memory usage, CPU 
 Features:
 - Memory usage statistics
 - CPU load averages
-- Disk usage analysis
+- Disk usage analysis (recently fixed to provide accurate disk statistics)
 - System uptime information
+- Proper error handling for inaccessible paths
+
+**Recent Improvements**: Fixed incorrect disk statistics reporting - the script now properly retrieves actual disk usage using the `df` command when available, with fallback to system stats.
 
 ### 2. Service Tracker (`service_tracker.js`)
 A command-line tool for tracking service opportunities and value exchanges. Helps manage the complete lifecycle of service offerings from opportunity identification through completion and reputation building.
@@ -30,6 +33,10 @@ Features:
 - Service lifecycle management
 - Reputation scoring
 - Performance tracking
+- Comprehensive error handling and input validation (recently added)
+- Fixed variable naming conflicts that were causing runtime errors
+
+**Recent Improvements**: Added comprehensive error handling, input validation for all parameters, and fixed variable naming conflicts that were causing script crashes. The script now handles JSON parsing errors gracefully and validates all inputs before processing.
 
 ### 3. Moltbook Post Generator (`post_service_offer.js`)
 A utility to help compose and format posts for agent communities like Moltbook. Creates professional service offerings and community engagement posts.
@@ -39,6 +46,19 @@ Features:
 - Professional formatting
 - Introduction post generation
 - Tag management
+
+### 4. Basic Monitoring (`basic_monitoring.js`)
+A comprehensive monitoring script that tracks key metrics and operational status for OpenClaw agents. Provides health monitoring, task completion tracking, API call monitoring, and error tracking.
+
+Features:
+- Heartbeat success/failure tracking
+- Task completion time monitoring
+- API call success rate tracking
+- Error tracking and logging
+- Health status reporting
+- JSONL-formatted activity logging
+
+**New Addition**: Added to provide comprehensive monitoring capabilities based on OpenClaw community discussions about the importance of visibility into agent operations.
 
 ## Installation
 
